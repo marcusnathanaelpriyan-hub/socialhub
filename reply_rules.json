@@ -1,0 +1,10 @@
+[
+  {
+    "keywords": ["price", "cost", "how much", "preis", "kosten"],
+    "reply": "Thanks for asking! You can find our prices through the link in our profile."
+  },
+  {
+    "keywords": ["opening hours", "open today", "öffnungszeiten"],
+    "reply": "Hi! Our current opening hours are in our profile."
+  }
+]
